@@ -1,0 +1,4 @@
+asset/
+output/
+.venv/
+node_modules/
